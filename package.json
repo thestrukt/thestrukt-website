@@ -1,0 +1,11 @@
+{
+  "name": "strukt-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "STRUKT — institutional website. Static, dependency-free.",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "license": "UNLICENSED"
+}
