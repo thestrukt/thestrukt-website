@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://strukt.org/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://strukt.org/frameworks.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://strukt.org/publications.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://strukt.org/academy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://strukt.org/certification.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://strukt.org/community.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://strukt.org/about.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://thestrukt.com/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://thestrukt.com/frameworks.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://thestrukt.com/publications.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://thestrukt.com/academy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thestrukt.com/certification.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thestrukt.com/community.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://thestrukt.com/about.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
 </urlset>

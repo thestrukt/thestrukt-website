@@ -37,6 +37,11 @@ Home · Frameworks · Framework detail (DDOF-01) · Publications (institutional 
 - **Touch targets** raised to the 44×44px minimum for the mobile menu button and filter chips.
 - Breakpoints: 904px (tablet/menu) and 599px (single-column). Gutter scales 64→32→20px.
 
+### Maintenance — Domain migration (2 July 2026)
+- **Domain migrated** from `strukt.org` to `https://thestrukt.com` across the entire site: canonical tags, Open Graph URLs, Twitter Card image URLs, the Organization JSON-LD (`url` + `@id` base), `sitemap.xml` (all 7 URLs), and `robots.txt` (`Sitemap:` line).
+- Canonicals and sitemap use the non-www apex `https://thestrukt.com` consistently. Verified **zero** remaining `strukt.org` references project-wide.
+- Recommended DNS/host follow-ups (outside the repo): 301-redirect `strukt.org` → `thestrukt.com`, add both apex and `www` in Vercel with `www`→apex redirect, and re-submit the sitemap in Google Search Console under the new property.
+
 ### Notes
 - Open via a local server, not `file://`, for local preview.
 - All copy and names are representative pending final editorial sign-off.

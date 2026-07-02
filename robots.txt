@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://strukt.org/sitemap.xml
+Sitemap: https://thestrukt.com/sitemap.xml
